@@ -121,6 +121,36 @@ small { font-size: 15px; white-space: nowrap; font-weight: 500; font-variant-num
 .work h3 { font-size: 19px }
 .work p { grid-column: 1; max-width: 800px }
 .work:last-child { border: none }
+.timeline { list-style: none; padding: 0; margin: 0 }
+.timeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 3px 20px;
+  padding-left: 26px;
+}
+.timeline li:not(:last-child) { padding-bottom: 24px }
+.timeline li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  inset: 12px auto -12px 5px;
+  width: 1px;
+  background: var(--line);
+}
+.timeline li::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 1px;
+  width: 9px;
+  height: 9px;
+  background: var(--blue);
+  box-shadow: 0 0 0 4px var(--paper);
+  border-radius: 50%;
+}
+.timeline h3 { font-size: 19px }
+.timeline p { grid-column: 1/-1 }
 footer { margin: 46px 0; justify-content: space-between; gap: 16px; flex-wrap: wrap }
 footer button, .bib-btn { font-weight: 600; color: var(--muted) }
 #toast { position: fixed; bottom: 26px; left: 50%; transform: translateX(-50%); color: var(--paper); background: var(--ink); padding: 9px 20px; border-radius: 8px; opacity: 0; pointer-events: none }
@@ -162,7 +192,8 @@ footer button, .bib-btn { font-weight: 600; color: var(--muted) }
   h2 { gap: 14px; margin-bottom: 20px }
   .work { gap: 4px 10px }
   .work p { grid-column: 1/-1 }
-  .work h3 { font-size: 18px }
+  .work h3, .timeline h3 { font-size: 18px }
+  .timeline li { grid-template-columns: 1fr }
   small { font-size: 14px }
   summary { font-size: 18px; gap: 10px }
   .status { font-size: 12px }
