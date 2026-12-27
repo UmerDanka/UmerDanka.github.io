@@ -31,39 +31,43 @@
     try {
       await navigator.clipboard.writeText(text);
     } catch {
-      const el = document.createElement('textarea');
-      el.value = text;
-      document.body.appendChild(el);
-      el.select();
-      document.execCommand('copy');
-      el.remove();
+      window.prompt('Copy this text', text);
+      return;
     }
     notify(msg);
   }
 
-  if (themeBtn) {
-    themeBtn.addEventListener('click', () => {
-      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      if (next === 'dark') {
-        root.setAttribute('data-theme', 'dark');
-      } else {
-        root.removeAttribute('data-theme');
-      }
-      localStorage.setItem('theme', next);
-    });
+  themeBtn.hidden = false;
+  function reflectTheme() {
+    themeBtn.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
   }
+  reflectTheme();
+  themeBtn.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    reflectTheme();
+    try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+  });
 
-  if (emailBtn) {
-    emailBtn.addEventListener('click', () => {
-      const addr = emailBtn.getAttribute('data-email');
-      if (addr) copy(addr, 'Copied ' + addr);
-    });
-  }
-
+  emailBtn.hidden = false;
+  emailBtn.addEventListener('click', () => copy(emailBtn.dataset.email, 'Email copied'));
   document.querySelectorAll('.bib-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const key = btn.getAttribute('data-bib');
-      if (key && bibtex[key]) copy(bibtex[key], 'BibTeX copied');
+    btn.hidden = false;
+    btn.addEventListener('click', () => copy(bibtex[btn.dataset.bib], 'BibTeX copied'));
+  });
+
+  // Reveal the right entry for links from both this page and the GitHub profile.
+  function reveal(hash) {
+    const target = document.getElementById(hash.slice(1));
+    const group = target?.closest('details');
+    if (!group) return;
+    group.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', () => {
+      if (location.hash === link.hash) reveal(link.hash);
     });
   });
+  window.addEventListener('hashchange', () => reveal(location.hash));
+  reveal(location.hash);
 })();

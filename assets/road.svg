@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 136" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs><g id="car">
+  <rect x="-22" y="-9" width="46" height="22" rx="6" fill="#274f83" opacity=".18"/>
+  <rect x="-23" y="-11" width="46" height="22" rx="6" fill="currentColor" stroke="#244a77"/>
+  <path d="M-17-8H13Q18 0 13 8H-17Q-20 0-17-8" fill="#223f64"/>
+  <path d="M-11-7H7L5 0L7 7H-11Z" fill="currentColor"/>
+  <path d="M-16-9H11M-16 9H11M21-7V-4M21 4V7" stroke="white" opacity=".8"/>
+  <path d="M-22-7V-4M-22 4V7" stroke="#ed8b57" stroke-width="1.7"/>
+</g></defs>
+<g transform="rotate(-19 160 68)">
+  <path d="M-40 0H360V136H-40" fill="#bfd6ef"/>
+  <path d="M-40 5H360V131H-40" fill="#96b5d9"/>
+  <path d="M-40 10H360M-40 126H360" stroke="#fff" stroke-width="2"/>
+  <path d="M-40 48H360M-40 88H360" stroke="#eef8ff" stroke-dasharray="14 11" stroke-width="2"/>
+  <use href="#car" transform="translate(78 29)" color="#f9fcff"/>
+  <use href="#car" transform="translate(264 29)" color="#3669ae"/>
+  <use href="#car" transform="translate(43 68)" color="#5a80ba"/>
+  <use href="#car" transform="translate(155 68) rotate(8)" color="#225aca"/>
+  <use href="#car" transform="translate(209 101) rotate(-25)" color="#f8fcff"/>
+  <use href="#car" transform="translate(93 107)" color="#e3effa"/>
+  <use href="#car" transform="translate(300 68)" color="#e3effa"/>
+  <path d="M89 61L111 62L133 65M145 110L161 108L186 106" stroke="#144abd" stroke-width="1.5" stroke-dasharray="3 4"/>
+</g>
+<g stroke="#103e9c" stroke-width="1.5">
+  <path d="M122 59V48H133M176 48H187V59M122 84V95H133M176 95H187V84"/>
+  <path d="M188 66V55H199M236 55H247V66M188 110V121H199M236 121H247V110"/>
+</g>
+</svg>
