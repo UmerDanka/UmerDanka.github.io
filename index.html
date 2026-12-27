@@ -1,244 +1,54 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Umer Danka — Computer Vision &amp; Multimodal AI</title>
-  <meta name="description" content="Muhammad Umer Danka — Computer Vision, Video Understanding, Vision-Language Models, and Efficient AI at Sunway University." />
-  <meta property="og:title" content="Muhammad Umer Danka" />
-  <meta property="og:description" content="Computer Vision &amp; Multimodal AI Researcher · Sunway University" />
-  <meta property="og:image" content="https://umerdanka.github.io/assets/avatar.jpg" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://umerdanka.github.io" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <script>
-    (function () {
-      if (localStorage.getItem('theme') === 'dark') {
-        document.documentElement.setAttribute('data-theme', 'dark');
-      }
-    })();
-  </script>
-</head>
-<body>
-  <header class="header">
-    <div class="wrap nav">
-      <a class="brand" href="#top">Umer Danka</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a class="hide-xs" href="#background">Background</a>
-        <a href="assets/Muhammad_Umer_Danka_CV.pdf" target="_blank" rel="noopener">CV</a>
-        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle light/dark mode">
-          <svg class="ico-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-          <svg class="ico-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        </button>
-      </nav>
-    </div>
-  </header>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Umer Danka · Applied Computer Vision Research</title>
+<meta name="description" content="Applied computer vision research by Muhammad Umer Danka. Video understanding, vision-language models and efficient inference.">
+<link rel="icon" href="favicon.svg"><link rel="canonical" href="https://umerdanka.github.io/">
+<meta property="og:image" content="https://umerdanka.github.io/assets/avatar.jpg">
+<script>try{if(localStorage.getItem('theme')==='dark') document.documentElement.dataset.theme='dark'}catch{}</script>
+<link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header><a class="mark" href="#" aria-label="Home">UD<span>.</span></a>
+<nav><a href="#research">Research</a><a href="#papers">Papers</a><a href="#projects">Projects</a></nav>
+<button id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button></header>
+<main id="main">
+<div class="hero"><img width="156" height="156" src="assets/avatar.jpg" alt="Portrait of Muhammad Umer Danka">
+<div><div class="tag">Applied researcher · Computer vision</div>
+<h1>Muhammad Umer Danka</h1>
+<p>I study how well AI recognises events in video, how it handles unfamiliar scenes and how to run it with less computing power.</p>
+<div class="links"><a class="btn" href="assets/Muhammad_Umer_Danka_CV.pdf">View CV ↗</a><a href="mailto:umerdanka2005@gmail.com">Email</a> <a href="https://github.com/UmerDanka">GitHub</a> <a href="https://scholar.google.com/citations?user=2J6ga3UAAAAJ">Google Scholar</a> <a href="https://www.linkedin.com/in/umer-danka/">LinkedIn</a></div></div></div>
 
-  <main class="wrap" id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-row">
-        <img class="avatar" src="assets/avatar.jpg" alt="Portrait of Muhammad Umer Danka" width="116" height="116" />
-        <div class="hero-text">
-          <h1>Muhammad Umer Danka</h1>
-          <p class="role">Computer Vision &amp; Multimodal AI · BSc (Hons) CS, Sunway University</p>
-          <p class="bio">Building leakage-free benchmarks, video understanding models, and fast GPU inference systems.</p>
-          <div class="links">
-            <a class="pill-cv" href="assets/Muhammad_Umer_Danka_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-            <a href="https://github.com/UmerDanka" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://scholar.google.com/citations?user=2J6ga3UAAAAJ" target="_blank" rel="noopener">Scholar</a>
-            <a href="https://orcid.org/0009-0008-3871-9236" target="_blank" rel="noopener">ORCID</a>
-            <a href="https://www.linkedin.com/in/umer-danka/" target="_blank" rel="noopener">LinkedIn</a>
-            <button class="link-btn" id="copyEmail" type="button" data-email="umerdanka2005@gmail.com">Email</button>
-          </div>
-        </div>
-      </div>
+<section id="research"><h2>Research</h2>
+<article><span class="num">01</span><div><h3>Violence detection</h3><p>I tested 13 vision-language models on 3,946 clips. Capping frame resolution cut memory use by 54% while improving accuracy to 96.15% for LLaVA-OV2.5-4B.</p></div><a class="repo" href="https://github.com/UmerDanka/violence">Project ↗</a></article>
+<article><span class="num">02</span><div><h3>Accident recognition</h3><p>I built SCAD from 513 surveillance videos. In the follow-up SAVER study, the best of 13 models reached 96.49% accuracy across five folds on the audited dataset.</p></div><a class="repo" href="https://github.com/UmerDanka/SCAD">SCAD ↗</a></article>
+<article><span class="num">03</span><div><h3>Waste classification</h3><p>I audited 10,576 images for repeated objects. On RealWaste, a compact model matched a much larger one with about 0.5% of its active parameters.</p></div><a class="repo" href="https://github.com/UmerDanka/WasteSense">WasteSense ↗</a></article></section>
+<section id="papers"><h2>Publications &amp; manuscripts</h2><div class="tag">Published · June 2026</div>
+<details><summary>From Chaos to Detection: Accident Benchmarking in Surveillance Videos with a Curated Dataset and 3D CNNs</summary><p>Muhammad Umer Danka, Ranjit Singh Sarban Singh, Muhammad Ayoub Danka</p><p>Engineering, Technology &amp; Applied Science Research, 16(3), 36051–36057.</p><div class="links"><a href="https://doi.org/10.48084/etasr.17024">Read article ↗</a> <button class="bib-btn" data-bib="danka2026scad">Copy BibTeX</button></div></details><div class="tag">Under review · 2026</div>
+<details><summary>Dataset-Informed Spatial Resolution Selection for Video Violence Detection Using X3D-S</summary><p>Muhammad Umer Danka, Imad Gohar, NZ Jhanjhi, Ranjit Singh Sarban Singh</p></details>
+<details><summary>SAVER: Systematic Assessment of Video Encoders for Surveillance Accident Recognition</summary><p>Muhammad Umer Danka, Imad Gohar, NZ Jhanjhi</p></details>
+<details><summary>WasteSense: A Comprehensive Benchmark of Pretrained Vision Backbones for Multi-Dataset Waste Image Classification</summary><p>Muhammad Umer Danka, Imad Gohar, Tan Wei Xuan, Tan Lih Zhe, Mirkamol Temirkulov, NZ Jhanjhi</p><p>Waste Management</p></details></section>
+<section id="projects"><h2>Projects</h2>
+<details class="group"><summary>Independent projects <small>4</small></summary>
+<div class="work"><h3><a href="https://github.com/UmerDanka/expense-tracker">Expense Tracker ↗</a></h3><small>Oct 2025</small><p>Built a web app that turns daily expenses into monthly charts and yearly totals.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/Web-Scraping-smartphones">Smartphone price prediction ↗</a></h3><small>Jun–Aug 2025</small><p>Collected over 1,000 listings, parsed 93% automatically and compared two price prediction models.</p></div>
+<div class="work"><h3><a href="https://www.kaggle.com/code/umerdanka/feature-engineering-for-house-prices?scriptVersionId=249062439">Ames house prices ↗</a></h3><small>Feb 2025</small><p>Trained XGBoost to estimate home values from property features, achieving a test RMSLE of 0.12252.</p></div>
+<div class="work"><h3>Image classification on CIFAR-10</h3><small>2025</small><p>Compared three ways to reduce overfitting in a convolutional network. Dropout performed best at 75.66% accuracy.</p></div></details>
+<details class="group"><summary>Coursework projects <small>10</small></summary>
+<div class="work"><h3><a href="https://github.com/UmerDanka/csc3074-ecommerce-aws">AWS e-commerce architecture ↗</a></h3><small>Dec 2026–Jan 2027 (in progress)</small><p>Designing a product catalogue and inventory system. Verified that the AWS test environment deploys and shuts down cleanly.</p></div>
+<div class="work"><h3>GeoGrid</h3><small>Nov–Dec 2026</small><p>Led a team that distributed satellite image analysis across six workers, cutting processing time from 225 to 42.5 seconds for 24 tiles.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/CanteenIQ">CanteenIQ ↗</a></h3><small>Nov–Dec 2026</small><p>Led development of a prototype that helps campus kitchens forecast meal demand and track food waste.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/short-stories-eportfolio">Short story portfolio ↗</a></h3><small>Jan 2026</small><p>Created a website collecting story drafts, literary analysis and reflections on the writing process.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/finance-tracker">Personal finance tracker ↗</a></h3><small>Nov–Dec 2025</small><p>Built a Haskell command-line tool that validates transactions, saves records and summarises spending by category.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/NightyRelief">NightyRelief ↗</a></h3><small>Aug–Sep 2025</small><p>Built a Scala desktop app for farmers, donors and aid recipients to coordinate food distribution.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/Pokemen-Battle-and-Catch-Game">Pokémon battle and catch game ↗</a></h3><small>Jun 2025 (published)</small><p>Built a Java game with turn-based battles, creature collection and scoring across five regions.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/SQL-Restaurant-Database-Project">YU Delights ↗</a></h3><small>Dec 2024</small><p>Designed a SQL database to track orders, payments and customer feedback across restaurant branches.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/9ty-Delights">9ty Delight ↗</a></h3><small>Dec 2024</small><p>Designed a responsive restaurant website with navigation that follows the section being viewed.</p></div>
+<div class="work"><h3><a href="https://github.com/UmerDanka/University-Management-System">University management system ↗</a></h3><small>2024</small><p>Built a Python desktop app for students and faculty to manage timetables, attendance and assignments.</p></div></details></section>
+<section><h2>Background</h2>
 
-      <dl class="facts" aria-label="Highlights">
-        <div><dt>Papers</dt><dd>1 Published · 3 Active</dd></div>
-        <div><dt>Academics</dt><dd>3.91 CGPA · 6× Dean's List</dd></div>
-        <div><dt>Scale</dt><dd>50+ Models Benchmarked</dd></div>
-        <div><dt>Compute</dt><dd>SACF HPC · L4–H100</dd></div>
-      </dl>
-    </section>
+<div class="work"><h3>Sunway University</h3><small>Expected Jan 2027</small><p>BSc (Hons) Computer Science · 3.91/4.00 · Jeffrey Cheah ACE Scholar</p></div>
 
-    <!-- RESEARCH & PUBLICATIONS -->
-    <section class="sec" id="research">
-      <h2>Research &amp; Publications</h2>
-      <div class="pub-list">
-        <article class="pub">
-          <div class="pub-top">
-            <span class="tag tag-pub">Published · ETASR 2026</span>
-            <div class="pub-links">
-              <a href="https://doi.org/10.48084/etasr.17024" target="_blank" rel="noopener">DOI</a>
-              <a href="https://github.com/UmerDanka/SCAD" target="_blank" rel="noopener">Code</a>
-              <button class="bib-btn" type="button" data-bib="danka2026scad">BibTeX</button>
-            </div>
-          </div>
-          <h3>From Chaos to Detection: Surveillance Accident Benchmarking with SCAD &amp; 3D CNNs</h3>
-          <p class="authors"><strong>M. U. Danka</strong>, R. S. S. Singh, M. A. Danka</p>
-          <p class="desc">Curated 1,122 surveillance accident clips across 4 datasets; established an 84.48% X3D-S baseline.</p>
-          <div class="chips"><span>1,122 Clips</span><span>4 Source Datasets</span><span>84.48% X3D-S</span></div>
-        </article>
-
-        <article class="pub">
-          <div class="pub-top">
-            <span class="tag tag-rev">Under Review · Waste Management</span>
-            <div class="pub-links">
-              <a href="https://github.com/UmerDanka/WasteSense" target="_blank" rel="noopener">Code</a>
-            </div>
-          </div>
-          <h3>WasteSense: Leakage-Conscious Multi-Dataset Waste Vision Benchmark</h3>
-          <p class="authors"><strong>M. U. Danka</strong>, I. Gohar, T. W. Xuan, T. L. Zhe, M. Temirkulov, N. Z. Jhanjhi</p>
-          <p class="desc">Zero-leakage audit across 10,576 waste images; compact ~86M ViTs match an 18.3B EVA-CLIP baseline.</p>
-          <div class="chips"><span>0.00% Leakage</span><span>96.16% TrashNet</span><span>~200× Fewer Params</span></div>
-        </article>
-
-        <article class="pub">
-          <div class="pub-top">
-            <span class="tag tag-rev">Under Review · Capstone + VLM</span>
-            <div class="pub-links">
-              <a href="https://github.com/UmerDanka/violence" target="_blank" rel="noopener">Code</a>
-            </div>
-          </div>
-          <h3>Dataset-Informed Violence Detection (X3D-S) &amp; Lightweight VLM Benchmarking</h3>
-          <p class="authors"><strong>M. U. Danka</strong>, R. S. S. Singh</p>
-          <p class="desc">Dataset-aware RGB X3D-S across 5 benchmarks plus 13 zero-shot VLMs evaluated on 3,946 clips.</p>
-          <div class="chips"><span>99.05% RLVS</span><span>96.15% Zero-Shot VLM</span><span>53.8 ms L4</span><span>−75.4% VRAM</span></div>
-        </article>
-
-        <article class="pub">
-          <div class="pub-top">
-            <span class="tag tag-prep">In Preparation · 2026</span>
-            <div class="pub-links">
-              <a href="https://github.com/UmerDanka/SCAD" target="_blank" rel="noopener">Code</a>
-            </div>
-          </div>
-          <h3>SAVER: Systematic Assessment of 3D Video Encoders for Accident Recognition</h3>
-          <p class="authors"><strong>M. U. Danka</strong>, I. Gohar</p>
-          <p class="desc">Zero-leakage 5-fold benchmark of 13 video encoders on 1,084 clips with persistent NVDEC profiling.</p>
-          <div class="chips"><span>96.49% OOF Acc</span><span>0.9913 AUC</span><span>5.15× Decode</span><span>70.9 ms Cascade</span></div>
-        </article>
-      </div>
-    </section>
-
-    <!-- SELECTED PROJECTS -->
-    <section class="sec" id="projects">
-      <div class="sec-head">
-        <h2>Selected Projects</h2>
-        <a class="more-link" href="https://github.com/UmerDanka?tab=repositories" target="_blank" rel="noopener">All repos →</a>
-      </div>
-
-      <div class="proj-grid">
-        <article class="proj">
-          <div class="proj-top">
-            <h3>GeoGrid</h3>
-            <span class="meta">NET3204 · 2026</span>
-          </div>
-          <p>Multi-node AWS EC2 cluster pairing Dask Distributed and HTCondor for geospatial batch analytics.</p>
-          <span class="stack">AWS EC2 · Dask · HTCondor · Python</span>
-        </article>
-
-        <article class="proj">
-          <div class="proj-top">
-            <h3><a href="https://github.com/UmerDanka/CanteenIQ" target="_blank" rel="noopener">CanteenIQ ↗</a></h3>
-            <span class="meta">CSC3024 · 2026</span>
-          </div>
-          <p>Three-role React &amp; TypeScript prototype for campus meal demand forecasting and waste tracking.</p>
-          <span class="stack">React · TypeScript · Tailwind · Recharts</span>
-        </article>
-
-        <article class="proj">
-          <div class="proj-top">
-            <h3><a href="https://www.kaggle.com/code/umerdanka/feature-engineering-for-house-prices?scriptVersionId=249062439" target="_blank" rel="noopener">Ames House Prices ↗</a></h3>
-            <span class="meta">Kaggle · 2025</span>
-          </div>
-          <p>Feature engineering, target encoding, and tuned XGBoost reaching <strong>0.12252 test RMSLE</strong>.</p>
-          <span class="stack">Python · XGBoost · pandas</span>
-        </article>
-
-        <article class="proj">
-          <div class="proj-top">
-            <h3><a href="https://github.com/UmerDanka/Web-Scraping-smartphones" target="_blank" rel="noopener">Smartphone Price ML ↗</a></h3>
-            <span class="meta">Independent · 2025</span>
-          </div>
-          <p>Automated scraping of 1,000+ listings (93% capture), spec cleaning, EDA, and Random Forest pricing.</p>
-          <span class="stack">Python · BeautifulSoup · scikit-learn</span>
-        </article>
-
-        <article class="proj">
-          <div class="proj-top">
-            <h3><a href="https://github.com/UmerDanka/finance-tracker" target="_blank" rel="noopener">Personal Finance CLI ↗</a></h3>
-            <span class="meta">PRG2214 · 2025</span>
-          </div>
-          <p>Pure functional Haskell CLI using algebraic data types, custom validation monads, and CSV storage.</p>
-          <span class="stack">Haskell · Stack · Cassava · <a href="https://youtu.be/TZ4GRFaMjcU" target="_blank" rel="noopener">Demo</a></span>
-        </article>
-
-        <article class="proj">
-          <div class="proj-top">
-            <h3><a href="https://github.com/UmerDanka/NightyRelief" target="_blank" rel="noopener">NightyRelief ↗</a></h3>
-            <span class="meta">PRG2104 · 2025</span>
-          </div>
-          <p>Multi-role ScalaFX &amp; Apache Derby MVC platform for aid distribution and farmer support (SDG 2).</p>
-          <span class="stack">Scala · ScalaFX · Apache Derby</span>
-        </article>
-      </div>
-    </section>
-
-    <!-- BACKGROUND -->
-    <section class="sec" id="background">
-      <h2>Background</h2>
-      <ul class="rows">
-        <li>
-          <span class="when">2024 – 2027</span>
-          <div><strong>Sunway University</strong> — BSc (Hons) Computer Science · CGPA 3.91 · 6× Dean's List · ACE Scholar</div>
-        </li>
-        <li>
-          <span class="when">Jan 2027</span>
-          <div><strong>SCAI SPARK Showcase</strong> — Capstone poster &amp; live demo, Sunway University (7 Jan)</div>
-        </li>
-        <li>
-          <span class="when">Jan – Apr 2026</span>
-          <div><strong>Kumo</strong> — Software Engineer Intern · 63 Jira tickets across 4 cloud apps (Angular, C#, ASP.NET Core, SQL)</div>
-        </li>
-        <li>
-          <span class="when">2022 – 2024</span>
-          <div><strong>IGCSE Add Maths Tutor</strong> — Mentored 3 students to an 84% (Grade A) exam average</div>
-        </li>
-        <li>
-          <span class="when">2023</span>
-          <div><strong>Sunway College</strong> — Foundation in Science &amp; Technology · GPA 4.00 · Entrance Scholar</div>
-        </li>
-      </ul>
-    </section>
-
-    <!-- TOOLKIT -->
-    <section class="sec" id="toolkit">
-      <h2>Toolkit</h2>
-      <dl class="stack-list">
-        <div><dt>AI &amp; Vision</dt><dd>PyTorch, Hugging Face, ViT / DINOv2–v3 / SigLIP 2 / EVA-02, X3D / VideoMAE V2 / V-JEPA 2.1, Lightweight VLMs, OpenCV, XGBoost</dd></div>
-        <div><dt>GPU &amp; Cloud</dt><dd>CUDA, NVDEC, FFmpeg, FP16/BF16, Latency &amp; VRAM Profiling, SACF HPC, Modal, AWS EC2, Dask, HTCondor, Linux</dd></div>
-        <div><dt>Software</dt><dd>Python, C# / ASP.NET Core, TypeScript / React, Angular, SQL, Scala, Haskell, Java, Git, LaTeX</dd></div>
-        <div><dt>Languages</dt><dd>English (Proficient) · Urdu (Upper-Intermediate) · Malay (Conversational)</dd></div>
-      </dl>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap footer-row">
-      <span>Muhammad Umer Danka · Shah Alam, Malaysia</span>
-      <a href="mailto:umerdanka2005@gmail.com">umerdanka2005@gmail.com</a>
-    </div>
-  </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="work"><h3>Kumo</h3><small>Jan–Apr 2026</small><p>Software engineering intern · Clinic management software</p></div>
+</section></main>
+<footer><div class="links"><a href="mailto:umerdanka2005@gmail.com">umerdanka2005@gmail.com</a><button id="copyEmail" data-email="umerdanka2005@gmail.com">Copy email</button></div><div class="links"><a href="https://orcid.org/0009-0008-3871-9236">ORCID</a> <a href="https://github.com/UmerDanka">GitHub</a> <a href="https://www.linkedin.com/in/umer-danka/">LinkedIn</a></div></footer>
+<div role="status" id="toast"></div></body></html>
