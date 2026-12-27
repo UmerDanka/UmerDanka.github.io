@@ -31,7 +31,12 @@ h3{font-size:18px;line-height:1.4;letter-spacing:-.02em;margin:0}
 article{display:grid;grid-template-columns:32px 1fr 114px;gap:14px;padding:24px 0;border-bottom:1px solid var(--line)}
 .num{padding-top:4px;font-variant-numeric:tabular-nums}
 .repo{justify-self:end;align-self:start;font-size:14px;font-weight:600}
-section .tag{margin:24px 0 0}
+#research strong{font-weight:600;color:var(--ink)}
+#papers .status{display:block;margin-bottom:4px;color:var(--accent);font-size:14px;font-weight:550}
+#papers details p{margin:0 0 5px}
+#papers summary{align-items:center}
+#papers summary>span{text-wrap:balance}
+#background .work+.work{border-top:1px solid var(--line)}
 details{border-bottom:1px solid var(--line)}
 summary{display:flex;align-items:baseline;gap:12px;padding:16px 0;font-weight:600;cursor:pointer;line-height:1.45;list-style:none}
 summary::-webkit-details-marker{display:none}
